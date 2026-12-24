@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Photo Gallery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body onload="addTabFocus()">
+  <main>
+    <h1>My Photo Gallery</h1>
+    <div id="image" aria-live="polite">Hover over an image below to display here.</div>
+
+    <img class="preview" src="https://picsum.photos/id/1015/800/600" alt="River winding between steep mountains"
+         onmouseover="upDate(this)" onmouseleave="undo()"
+         onfocus="upDate(this)" onblur="undo()">
+    <img class="preview" src="https://picsum.photos/id/1025/800/600" alt="Pug wrapped in a blanket"
+         onmouseover="upDate(this)" onmouseleave="undo()"
+         onfocus="upDate(this)" onblur="undo()">
+    <img class="preview" src="https://picsum.photos/id/1043/800/600" alt="Outdoor scenery in soft light"
+         onmouseover="upDate(this)" onmouseleave="undo()"
+         onfocus="upDate(this)" onblur="undo()">
+    <img class="preview" src="https://picsum.photos/id/1003/800/600" alt="Young deer looking at the camera"
+         onmouseover="upDate(this)" onmouseleave="undo()"
+         onfocus="upDate(this)" onblur="undo()">
+    <img class="preview" src="https://picsum.photos/id/1018/800/600" alt="Green mountain landscape under a cloudy sky"
+         onmouseover="upDate(this)" onmouseleave="undo()"
+         onfocus="upDate(this)" onblur="undo()">
+    <img class="preview" src="https://picsum.photos/id/1074/800/600" alt="Lioness resting and looking ahead"
+         onmouseover="upDate(this)" onmouseleave="undo()"
+         onfocus="upDate(this)" onblur="undo()">
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

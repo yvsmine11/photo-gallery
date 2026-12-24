@@ -1,0 +1,16 @@
+body { margin: 2%; font-family: Arial, sans-serif; text-align: center; }
+#image {
+  max-width: 650px;
+  height: 400px;
+  margin: 0 auto 20px;
+  line-height: 400px;
+  background-color: #8e68ff;
+  background-image: url('');
+  background-size: cover;
+  background-position: center;
+  color: white;
+  font-size: 1.3em;
+  text-shadow: 0 1px 4px black;
+}
+.preview { width: 30%; max-width: 200px; margin: 0 1%; cursor: pointer; }
+.preview:focus { outline: 4px solid #1a1a1a; outline-offset: 2px; }
